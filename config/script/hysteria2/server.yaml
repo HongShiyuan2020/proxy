@@ -1,25 +1,24 @@
 listen: :443
 
-acme:
-  domains:
-    - random.drrr-sy.top
-  email: hongsy2020@foxmail.com
+acme: 
+    domains:
+        - 
+    email: abc@abc.com
 
-auth:
-  type: password
-  password: 0CA78052-A8A6-46E7-A859-3D767614E8E6
+auth: 
+    type: password
+    password: BUcsqFv8AEJHH1MrxmVXryScP3o)zn2n5ARCn6][XEzfjERFEORN79WgrYxC0MDw
 
 masquerade:
-  type: proxy
-  proxy:
-    url: https://www.microsoft.com
-    rewriteHost: true
-  listenHTTP: :80
-  listenHTTPS: :443
-  forceHTTPS: true
+    type: proxy
+    proxy: 
+        url: https://www.microsoft.com
+        rewriteHost: true
+    listenHTTP: :80
+    listenHTTPS: :443
+    forceHTTPS: true
 
-obfs:
-  type: salamander
-  salamander:
-    password: 779BA00B-BBBC-454B-825A-18F22D26C37B 
-
+obfs: 
+    type: salamander
+    salamander:
+        password: nHxpRTxBfivL)iZi1Ugs7]r6fl(]D0y3r)SljXqmSQot3X]krpc@az5lOxq0)Apg
