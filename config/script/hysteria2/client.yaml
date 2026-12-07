@@ -30,8 +30,6 @@ proxies:
       udp: true,
       skip-cert-verify: false,
       sni: random.drrr-sy.top,
-      obfs: salamander,
-      obfs-password: {{OBFS_PWD}},
       client-fingerprint: "chrome"
     }
 proxy-groups:

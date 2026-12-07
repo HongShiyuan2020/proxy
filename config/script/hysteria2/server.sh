@@ -40,12 +40,6 @@ masquerade:
   listenHTTP: :80
   listenHTTPS: :443
   forceHTTPS: true
-
-obfs:
-  type: salamander
-  salamander:
-    password: ${OBS_PASS} 
-
 EOF
 
 sed -e "s|{{PASSWORD}}|$PASSWORD|g" \
